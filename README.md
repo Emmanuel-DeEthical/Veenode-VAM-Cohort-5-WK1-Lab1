@@ -21,3 +21,6 @@ Offline evidence-based lab for **Arete Learning Centre** (fictional scenario). T
 
 ## Files
 - [`worksheet.md`](./worksheet.md) — Full analyst notes and evidence mapping.
+
+- ## Proof of Completion
+![Week 1 Lab 1 Result — 80/80 Gold Medal](./proof-80-80.png)
