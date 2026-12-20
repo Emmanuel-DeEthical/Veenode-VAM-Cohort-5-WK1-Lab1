@@ -24,3 +24,19 @@ Offline evidence-based lab for **Arete Learning Centre** (fictional scenario). T
 
 - ## Proof of Completion
 ![Week 1 Lab 1 Result — 80/80 Gold Medal](./proof-80-80.png)
+
+## Security Mapping Flow
+
+```mermaid
+flowchart LR
+    A[A01: Contact Register<br/>Owner: Admissions] --> E1[E01: Unauthorised Disclosure<br/>Goal: Confidentiality]
+    E1 --> C1[O01: Shared Account / No MFA<br/>Control: C01 Individual Accounts + MFA]
+
+    B[A02: Assessment Marks<br/>Owner: Academic lead] --> E2[E02: Unapproved Mark Change<br/>Goal: Integrity]
+    E2 --> C2[O02: Editable by Anyone<br/>Control: C02 Restricted Editing + History]
+
+    C[A03: Teaching Portal<br/>Owner: Operations] --> E3[E03: Unavailable in Class<br/>Goal: Availability]
+    E3 --> C3[O03: No Tested Recovery<br/>Control: C03 Tested Recovery + Monitoring]
+
+    D[A04: Backup Archive<br/>Owner: IT lead] --> E4[O04: Backup Never Restored<br/>Goal: Availability / Recovery]
+    E4 --> C4[Control: C04 Timed Restore Exercise]
